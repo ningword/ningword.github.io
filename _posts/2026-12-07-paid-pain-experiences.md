@@ -21,10 +21,6 @@ tags:
 - HYROX
 ---
 
-<blockquote class="story-epigraph">
-在所有身体感受中，唯痛苦像一条可以通航且永不干涸的河流，将人类带向大海。无论人们在何处耽迷，快乐都不过是一条死胡同。<br>——瓦尔特·本雅明（<a href="https://cssn.cn/zx/zx_zxxs/202302/t20230213_5587829.shtml">引自《妥协社会：今日之痛》题记</a>）
-</blockquote>
-
 <nav class="story-toc" aria-label="文章目录">
   <span>IN THIS STORY</span>
   <a href="#section-01">01 / 人们开始付费体验痛苦</a>
@@ -78,9 +74,8 @@ tags:
 
 <h2 id="section-03" class="story-section-heading"><span>03</span> 为什么越害怕痛苦，越有人主动消费痛苦？</h2>
 
-<figure class="article-inline-illustration article-inline-illustration--documentary">
+<figure class="article-inline-illustration">
 <img src="{{ '/assets/uploads/paid-pain-experiences/article-images/han-byung-chul.jpeg' | relative_url }}" alt="韩炳哲与现代社会生活场景的拼贴插画" width="915" height="669" loading="lazy">
-<figcaption>插图取自本文原稿，原始出处待核实。</figcaption>
 </figure>
 
 Cova 解释了人们为什么愿意通过痛苦体验暂时逃离日常生活，韩炳哲则提供了另一个视角：为什么在一个越来越害怕痛苦的社会里，人们反而开始主动消费痛苦？
@@ -134,12 +129,11 @@ Cova 解释了人们为什么愿意通过痛苦体验暂时逃离日常生活，
 body.post-page .article--compact-images .article-hero__media{background:#111}
 body.post-page .article--compact-images .article-hero__image{object-fit:contain}
 body.post-page .article--compact-images .article-cover-caption{width:var(--reading-cover)}
-.story-epigraph{max-width:680px;margin:54px auto 70px;padding:0 0 0 24px;border-left:2px solid #c86b32;color:#6c6258;font-size:18px;line-height:2.05;font-family:serif}
 .story-toc{max-width:680px;margin:0 auto 72px;padding:24px 28px;background:#f5f0e6;border-top:1px solid #d8c6a9;border-bottom:1px solid #d8c6a9;display:flex;flex-direction:column;gap:12px}
 .story-toc span{font-size:10px;letter-spacing:.18em;color:#a15b31;margin-bottom:5px}
 .story-toc a{font-size:13px;text-decoration:none;color:#4c4741}
 .story-toc a:hover{color:#b65e2e}
 .story-section-heading{max-width:680px;margin:90px auto 34px!important;padding-top:22px;border-top:1px solid #d9cdbb;display:flex;align-items:baseline;gap:18px;font-size:25px!important;line-height:1.5!important;color:#28231e}
 .story-section-heading span{font-family:Georgia,serif;color:#c36a36;font-size:36px;font-weight:400}
-@media(max-width:700px){.story-epigraph{margin:35px 22px 48px;font-size:16px}.story-toc{margin:0 20px 50px;padding:20px}.story-section-heading{margin:64px 20px 26px!important;font-size:21px!important;gap:12px}.story-section-heading span{font-size:30px}}
+@media(max-width:700px){.story-toc{margin:0 20px 50px;padding:20px}.story-section-heading{margin:64px 20px 26px!important;font-size:21px!important;gap:12px}.story-section-heading span{font-size:30px}}
 </style>
