@@ -2524,3 +2524,26 @@ body.dark-section .contact-email :is(a, button):focus-visible {
   outline: 2px solid var(--accent);
   outline-offset: 4px;
 }
+
+/* Keep this long-form article's images within the reading column. */
+body.post-page .article--compact-images {
+  --reading-cover: min(760px, calc(100% - 36px));
+  --reading-figure: min(540px, calc(100% - 44px));
+}
+body.post-page .article--compact-images .article-hero {
+  aspect-ratio: 16 / 8;
+  margin-bottom: clamp(28px, 5vw, 52px);
+}
+body.post-page .article--compact-images .prose > figure img {
+  width: 100%;
+  height: auto;
+  margin-inline: auto;
+}
+body.post-page .article--compact-images .prose > figure .story-portrait {
+  max-width: 230px;
+}
+@media (max-width: 540px) {
+  body.post-page .article--compact-images .article-hero {
+    aspect-ratio: 4 / 3;
+  }
+}

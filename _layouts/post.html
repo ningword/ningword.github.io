@@ -1,7 +1,7 @@
 ---
 layout: default
 ---
-<article class="article{% if page.article_style == 'reading' %} article--reading{% endif %}">
+<article class="article{% if page.article_style == 'reading' %} article--reading{% endif %}{% if page.article_image_style == 'compact' %} article--compact-images{% endif %}">
   <a class="back-link" href="{{ '/archive/' | relative_url }}" onclick="if (window.history.length > 1) { window.history.back(); return false; }"><span class="button-copy"><span class="button-zh">← 返回上一层</span><span class="button-en">BACK TO PREVIOUS PAGE</span></span></a>
   {% if page.cover %}
   <section class="article-hero{% if page.immersive_cover %} article-hero--immersive{% endif %}"{% unless page.immersive_cover %} data-article-parallax{% endunless %} aria-label="{{ page.title | escape }}">
