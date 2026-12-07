@@ -27,7 +27,7 @@ layout: default
   {% if page.cover and page.cover_credit %}
   <p class="article-cover-caption">
     {% if page.cover_caption %}{{ page.cover_caption | escape }}<br>{% endif %}
-    {{ page.cover_credit_label | default: "封面摄影" | escape }}：<a href="{{ page.cover_source | escape }}">{{ page.cover_credit | escape }}</a> · <a rel="license" href="{{ page.cover_license_url | escape }}">{{ page.cover_license | escape }}</a>
+    {{ page.cover_credit_label | default: "封面摄影" | escape }}：<a href="{{ page.cover_source | escape }}">{{ page.cover_credit | escape }}</a>{% if page.cover_license and page.cover_license_url %} · <a rel="license" href="{{ page.cover_license_url | escape }}">{{ page.cover_license | escape }}</a>{% endif %}
   </p>
   {% endif %}
   <div class="prose">{{ content }}</div>
