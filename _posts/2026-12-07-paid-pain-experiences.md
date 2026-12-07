@@ -32,7 +32,7 @@ tags:
 
 <h2 id="section-01" class="story-section-heading"><span>01</span> 人们开始付费体验痛苦</h2>
 
-<figure class="article-inline-illustration article-inline-illustration--documentary">
+<figure class="article-inline-illustration article-inline-illustration--wide article-inline-illustration--documentary">
 <img src="{{ '/assets/uploads/paid-pain-experiences/article-images/hyrox-official.png' | relative_url }}" alt="HYROX 官网截图，选手穿过室内赛场的拱门" width="1270" height="663" loading="lazy">
 <figcaption>图片来源为<a href="https://hyrox.com/the-fitness-race/">HYROX 官网</a>，同文首封面。</figcaption>
 </figure>
@@ -53,17 +53,17 @@ tags:
 
 在中国消费者中同样存在着大量以逃离日常生活为动机的痛苦消费。以近年来兴起的 HYROX 为例，2026 年新华社的一篇报道发现，参与者中有相当一部分来自金融、互联网、人工智能等高压行业。在采访中，一位赛事教练提到，越是高压职业，越需要通过高强度运动释放压力。对于这些日常生活中习惯于面对电脑、处理工作任务和承担职业责任的人而言，推雪橇、划船机和反复跑步所带来的身体疲惫，反而成为一种暂时脱离工作压力的途径。[^xinhua]
 
-<figure class="article-inline-illustration article-inline-illustration--documentary">
+<figure class="article-inline-illustration article-inline-illustration--wide article-inline-illustration--documentary" style="max-width:590px">
 <img src="{{ '/assets/uploads/paid-pain-experiences/article-images/spartan-training.png' | relative_url }}" alt="斯巴达勇士赛宣传语：像斯巴达勇士一样训练、饮食和思考" width="590" height="216" loading="lazy">
 <figcaption>图片来源为<a href="https://cn.spartan.com/zh">斯巴达勇士赛中国官网</a>宣传素材。截图沿用原稿裁切。</figcaption>
 </figure>
 
-<figure class="article-inline-illustration article-inline-illustration--documentary">
+<figure class="article-inline-illustration article-inline-illustration--wide article-inline-illustration--documentary">
 <img src="{{ '/assets/uploads/paid-pain-experiences/article-images/spartan-campaign.png' | relative_url }}" alt="斯巴达勇士赛宣传图，黑白人物特写叠加中文文案" width="1271" height="459" loading="lazy">
 <figcaption>图片来源为<a href="https://cn.spartan.com/zh">斯巴达勇士赛中国官网</a>宣传页面。</figcaption>
 </figure>
 
-<figure class="article-inline-illustration article-inline-illustration--documentary">
+<figure class="article-inline-illustration article-inline-illustration--wide article-inline-illustration--documentary">
 <img src="{{ '/assets/uploads/paid-pain-experiences/article-images/spartan-race-formats.png' | relative_url }}" alt="斯巴达勇士赛超级赛和野兽赛的障碍项目与赛程" width="1203" height="621" loading="lazy">
 <figcaption>图片来源为<a href="https://cn.spartan.com/zh/race/spartan-races">斯巴达勇士赛中国官网的障碍赛种类页面</a>。</figcaption>
 </figure>
@@ -74,7 +74,7 @@ tags:
 
 <h2 id="section-03" class="story-section-heading"><span>03</span> 为什么越害怕痛苦，越有人主动消费痛苦？</h2>
 
-<figure class="article-inline-illustration">
+<figure class="article-inline-illustration article-inline-illustration--wide" style="max-width:915px">
 <img src="{{ '/assets/uploads/paid-pain-experiences/article-images/han-byung-chul.jpeg' | relative_url }}" alt="韩炳哲与现代社会生活场景的拼贴插画" width="915" height="669" loading="lazy">
 </figure>
 
@@ -100,7 +100,7 @@ Cova 解释了人们为什么愿意通过痛苦体验暂时逃离日常生活，
 
 而更重要的一点在于，这些通常是可以被讲述的、被升华的痛苦。因为痛苦往往伴随着一种可以被讲述的故事，参与者可以说“我完成了以往不敢想象的挑战！”、“我重新认识了自己”、“我才是身体真正的主人！”……。这些消费体验都可以转化为一种个人叙事——我经历了什么，我克服了什么，我又证明了什么。
 
-<figure class="article-inline-illustration article-inline-illustration--documentary">
+<figure class="article-inline-illustration article-inline-illustration--wide article-inline-illustration--documentary">
 <img src="{{ '/assets/uploads/paid-pain-experiences/article-images/pain-consumption-collage.jpeg' | relative_url }}" alt="由山地挑战、社交媒体记录和集体体验组成的拼贴插画" width="1267" height="634" loading="lazy">
 <figcaption>本文配图，由 ChatGPT 生成。</figcaption>
 </figure>
@@ -126,6 +126,8 @@ Cova 解释了人们为什么愿意通过痛苦体验暂时逃离日常生活，
 [^han]: 韩炳哲（2023）。[《妥协社会：今日之痛》](https://cssn.cn/zx/zx_zxxs/202302/t20230213_5587829.shtml)。吴琼译，中信出版集团。链接为中国社会科学网书介，附本雅明题记。
 
 <style>
+body.post-page .article--compact-images{--reading-cover:min(960px,calc(100% - 36px))}
+body.post-page .article--compact-images .prose>figure.article-inline-illustration--wide{max-width:1040px}
 body.post-page .article--compact-images .article-hero__media{background:#111}
 body.post-page .article--compact-images .article-hero__image{object-fit:contain}
 body.post-page .article--compact-images .article-cover-caption{width:var(--reading-cover)}
