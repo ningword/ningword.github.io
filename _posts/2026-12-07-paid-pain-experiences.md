@@ -9,9 +9,9 @@ date: '2026-12-07T00:00:00+08:00'
 category_group: 文化与消费
 subcategory: 消费趋势观察
 description: 从 HYROX、极限运动到恐怖体验，讨论人们为什么愿意为疲惫、恐惧和不适付费，以及市场如何将痛苦转化为一种体验商品。
-cover: /assets/uploads/paid-pain-experiences/cover.webp
-cover_alt: HYROX 室内赛场的黑白照片，选手从充气拱门下跑过。
-cover_caption: HYROX 官网赛事照片。
+cover: /assets/uploads/paid-pain-experiences/article-images/hyrox-official.png
+cover_alt: HYROX 官网截图，选手穿过室内赛场的拱门。
+cover_caption: HYROX 官网截图。
 tags:
 - 痛苦消费
 - 消费文化
@@ -35,8 +35,8 @@ tags:
 <h2 id="section-01" class="story-section-heading"><span>01</span> 人们开始付费体验痛苦</h2>
 
 <figure class="article-inline-illustration">
-<img src="{{ '/assets/uploads/paid-pain-experiences/hyrox-official.webp' | relative_url }}" alt="HYROX 参赛者在赛场上推雪橇" width="1100" height="733" loading="lazy">
-<figcaption>赛事照片来自 <a href="https://hyrox.com/the-fitness-race/">HYROX 官网</a>。</figcaption>
+<img src="{{ '/assets/uploads/paid-pain-experiences/article-images/hyrox-official.png' | relative_url }}" alt="HYROX 官网截图，选手穿过室内赛场的拱门" width="1270" height="663" loading="lazy">
+<figcaption>HYROX 官网图片。（<a href="https://hyrox.com/the-fitness-race/">HYROX 官网</a>截图）</figcaption>
 </figure>
 
 2026 年可以被看作是 HYROX 的盛行之年。
@@ -56,12 +56,16 @@ tags:
 在中国消费者中同样存在着大量以逃离日常生活为动机的痛苦消费。以近年来兴起的 HYROX 为例，2026 年新华社的一篇报道发现，参与者中有相当一部分来自金融、互联网、人工智能等高压行业。在采访中，一位赛事教练提到，越是高压职业，越需要通过高强度运动释放压力。对于这些日常生活中习惯于面对电脑、处理工作任务和承担职业责任的人而言，推雪橇、划船机和反复跑步所带来的身体疲惫，反而成为一种暂时脱离工作压力的途径。
 
 <figure class="article-inline-illustration">
-<img src="{{ '/assets/uploads/paid-pain-experiences/spartan-hero.webp' | relative_url }}" alt="斯巴达勇士赛参赛者在草地上拉绳" width="1120" height="495" loading="lazy">
-<figcaption>赛事照片来自 <a href="https://cn.spartan.com/zh">斯巴达勇士赛官网</a>。</figcaption>
+<img src="{{ '/assets/uploads/paid-pain-experiences/article-images/spartan-training.png' | relative_url }}" alt="斯巴达勇士赛宣传语：像斯巴达勇士一样训练、饮食和思考" width="590" height="216" loading="lazy">
+<figcaption>截图来自<a href="https://cn.spartan.com/zh">斯巴达勇士赛官网</a>。</figcaption>
 </figure>
 
 <figure class="article-inline-illustration">
-<img src="{{ '/assets/uploads/paid-pain-experiences/spartan-banner.webp' | relative_url }}" alt="斯巴达勇士赛参赛者攀爬障碍物" width="1120" height="389" loading="lazy">
+<img src="{{ '/assets/uploads/paid-pain-experiences/article-images/spartan-campaign.png' | relative_url }}" alt="斯巴达勇士赛宣传图，黑白人物特写叠加中文文案" width="1271" height="459" loading="lazy">
+</figure>
+
+<figure class="article-inline-illustration">
+<img src="{{ '/assets/uploads/paid-pain-experiences/article-images/spartan-race-formats.png' | relative_url }}" alt="斯巴达勇士赛超级赛和野兽赛的障碍项目与赛程" width="1203" height="621" loading="lazy">
 </figure>
 
 类似的现象也出现在高空跳伞消费中。中国新闻网采访的一位跳伞体验者表示，在空中飞翔的那一刻，他能够短暂地抛掉日常生活中的烦恼和压力。因此，即便起跳前的等待与真正跃出机舱的瞬间都伴随着强烈的恐惧和心理煎熬，他依然愿意付费体验这种主动寻求的痛苦。此外，斯巴达勇士赛等障碍赛事也吸引了大量城市职场人主动参与。他们花钱让自己陷入泥泞、疲惫和身体极限之中，将满身泥浆、狼狈不堪的状态视为值得记录和分享的体验。对于这些消费者而言，身体上的不适并不完全是需要规避的负面感受，反而成为打破日常生活惯性、重新感受自我的一种方式。
@@ -71,8 +75,7 @@ tags:
 <h2 id="section-03" class="story-section-heading"><span>03</span> 为什么越害怕痛苦，越有人主动消费痛苦？</h2>
 
 <figure class="article-inline-illustration">
-<img class="story-portrait" src="{{ '/assets/uploads/paid-pain-experiences/han-byung-chul.webp' | relative_url }}" alt="韩炳哲肖像" width="680" height="954" loading="lazy">
-<figcaption>韩炳哲。摄影 <a href="https://commons.wikimedia.org/wiki/File:2015_Byung-Chul_Han_(cropped)2.jpg">ActuaLitté</a>，<a rel="license" href="https://creativecommons.org/licenses/by-sa/2.0/">CC BY-SA 2.0</a>，图片已转换格式。</figcaption>
+<img src="{{ '/assets/uploads/paid-pain-experiences/article-images/han-byung-chul.jpeg' | relative_url }}" alt="韩炳哲与现代社会生活场景的拼贴插画" width="915" height="669" loading="lazy">
 </figure>
 
 Cova 解释了人们为什么愿意通过痛苦体验暂时逃离日常生活，韩炳哲则提供了另一个视角：为什么在一个越来越害怕痛苦的社会里，人们反而开始主动消费痛苦？
@@ -98,7 +101,7 @@ Cova 解释了人们为什么愿意通过痛苦体验暂时逃离日常生活，
 而更重要的一点在于，这些通常是可以被讲述的、被升华的痛苦。因为痛苦往往伴随着一种可以被讲述的故事，参与者可以说“我完成了以往不敢想象的挑战！”、“我重新认识了自己”、“我才是身体真正的主人！”……。这些消费体验都可以转化为一种个人叙事——我经历了什么，我克服了什么，我又证明了什么。
 
 <figure class="article-inline-illustration">
-<img src="{{ '/assets/uploads/paid-pain-experiences/pain-consumption-collage.webp' | relative_url }}" alt="山地挑战、社交媒体记录与集体体验组成的痛苦消费拼贴" width="1400" height="700" loading="lazy">
+<img src="{{ '/assets/uploads/paid-pain-experiences/article-images/pain-consumption-collage.jpeg' | relative_url }}" alt="由山地挑战、社交媒体记录和集体体验组成的拼贴插画" width="1267" height="634" loading="lazy">
 </figure>
 
 于是品牌实际上也在向消费者出售一种身份认同与自我表达的机会。过去，品牌通常试图消除消费者在使用产品和服务过程中的不适，更多地强调舒适、愉悦、便捷。但如今，一种新的商业逻辑开始出现——品牌不再试图让消费者感到轻松，反而主动设计让他们感到疲惫、紧张、恐惧甚至疼痛的体验，即它们没有消除痛苦，而是重新赋予痛苦一种值得付费的意义。痛苦可以意味着成就，意味着刺激，也可以意味着自我改变。市场真正出售的，从来都不是痛苦本身，而是消费者系统通过承受痛苦而获得的另一种自我认知。
@@ -110,6 +113,8 @@ Cova 解释了人们为什么愿意通过痛苦体验暂时逃离日常生活，
 或许我们并非真的开始喜欢痛苦，只是当日常生活越来越强调舒适、效率和积极情绪时，那些主动选择的疲惫、恐惧和不适，反而让我们重新感受到身体的存在，以及自己仍然能够承受和挑战些什么。但当痛苦也成为一种可以被定价、包装和出售的商品，我们是否又陷入了另一场自我证明的赛事中？我们试图通过逃离日常生活，却又不断要求自己从痛苦中获得成长和进步。对于品牌而言，与其一味追求更强烈的刺激，不如思考如何设计有边界、有意义且能够引发情感共鸣的深刻体验。消费者真正愿意付费不是痛苦本身，而是经历之后的深刻体验，和“escape from everyday life”。
 
 <style>
+body.post-page .article--compact-images .article-hero__media{background:#111}
+body.post-page .article--compact-images .article-hero__image{object-fit:contain}
 .story-epigraph{max-width:680px;margin:54px auto 70px;padding:0 0 0 24px;border-left:2px solid #c86b32;color:#6c6258;font-size:18px;line-height:2.05;font-family:serif}
 .story-toc{max-width:680px;margin:0 auto 72px;padding:24px 28px;background:#f5f0e6;border-top:1px solid #d8c6a9;border-bottom:1px solid #d8c6a9;display:flex;flex-direction:column;gap:12px}
 .story-toc span{font-size:10px;letter-spacing:.18em;color:#a15b31;margin-bottom:5px}
