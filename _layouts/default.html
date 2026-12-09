@@ -83,15 +83,27 @@ html:has(.site-menu[open]) { overflow: hidden; }
   align-items: center;
   min-height: clamp(82px, 16vw, 108px);
   padding: .85rem clamp(10px, 2.8vw, 18px);
-  border: 1px solid #a2b19f;
-  background: #f5f7ef;
+  border: 0;
+  border-radius: .7rem;
+  background: #f9fbf4;
+  box-shadow: 0 3px 0 #bacab7, 0 6px 12px rgb(36 57 49 / 13%);
   color: inherit;
   text-decoration: none;
+  transition: background-color 150ms ease, box-shadow 150ms ease, transform 150ms ease;
   font-size: clamp(1rem, 4.3vw, 1.5rem);
   line-height: 1.45;
 }
 .site-menu__links a span { text-wrap: balance; }
-.site-menu__links a:hover, .site-menu__close:hover { background: #dce8d7; }
+.site-menu__links a:hover {
+  background: #fff;
+  box-shadow: 0 4px 0 #bacab7, 0 8px 14px rgb(36 57 49 / 16%);
+  transform: translateY(-1px);
+}
+.site-menu__links a:active {
+  box-shadow: 0 1px 0 #bacab7, 0 2px 4px rgb(36 57 49 / 12%);
+  transform: translateY(2px);
+}
+.site-menu__close:hover { background: #dce8d7; }
 .site-menu__pages { display: flex; gap: 1rem; flex-wrap: wrap; }
 .site-menu__pages a { color: #384f44; text-underline-offset: .25em; }
 .site-menu__pages a:hover { color: #182b22; }
@@ -104,6 +116,8 @@ html:has(.site-menu[open]) { overflow: hidden; }
 }
 @media (prefers-reduced-motion: reduce) {
   .site-menu[open] { animation: none; }
+  .site-menu__links a { transition: none; }
+  .site-menu__links a:is(:hover, :active) { transform: none; }
 }
 </style>
 </head>
