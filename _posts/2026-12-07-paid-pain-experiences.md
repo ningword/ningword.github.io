@@ -106,7 +106,6 @@ Cova解释了人们为什么愿意通过痛苦体验暂时逃离日常生活，�
 
 <figure class="article-inline-illustration article-inline-illustration--wide article-inline-illustration--documentary">
 <img src="{{ '/assets/uploads/paid-pain-experiences/article-images/pain-consumption-collage.jpeg' | relative_url }}" alt="由山地挑战、社交媒体记录和集体体验组成的拼贴插画" width="1267" height="634" loading="lazy">
-<figcaption>本文配图，由 ChatGPT 生成。</figcaption>
 </figure>
 
 于是品牌实际上也在向消费者出售一种身份认同与自我表达的机会。过去，品牌通常试图消除消费者在使用产品和服务过程中的不适，更多地强调舒适、愉悦、便捷。但如今，一种新的商业逻辑开始出现——品牌不再试图让消费者感到轻松，反而主动设计让他们感到疲惫、紧张、恐惧甚至疼痛的体验<sup><a href="#reference-5">[5]</a></sup><sup><a href="#reference-6">[6]</a></sup><sup><a href="#reference-15">[15]</a></sup>，即它们没有消除痛苦，而是重新赋予痛苦一种值得付费的意义。痛苦可以意味着成就，意味着刺激，也可以意味着自我改变。市场真正出售的，从来都不是痛苦本身，而是消费者系统通过承受痛苦而获得的另一种自我认知。
