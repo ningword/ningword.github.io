@@ -1,26 +1,23 @@
-{% if include.posts == nil %}
-  {% assign items = site.posts %}
-{% else %}
-  {% assign items = include.posts %}
-{% endif %}
+{% assign items = include.posts %}
 {% if items.size > 0 %}
-<ul class="post-list">
-{% for post in items limit:include.limit %}
-  <li>
-    <a class="post-list-link" href="{{ post.url | relative_url }}" aria-label="阅读全文：{{ post.title | escape }}">
-      <div class="post-list-main">
-        <span class="post-date">{{ post.date | date: "%Y.%m.%d" }}</span>
-        <span class="post-title">{{ post.title }}</span>
-        <span class="post-arrow">↗</span>
+<div class="archive-editorial-grid">
+  {% for post in items %}
+  <article class="archive-editorial-card">
+    <a href="{{ post.url | relative_url }}">
+      <div class="archive-editorial-image">
+        <img src="{% if post.cover %}{{ post.cover | relative_url }}{% else %}{{ '/assets/images/default-cover.svg' | relative_url }}{% endif %}" alt="" loading="lazy" decoding="async">
       </div>
-      {% if post.description %}<p class="post-excerpt">{{ post.description }}</p>{% endif %}
-      {% if post.subcategory or post.category_group %}
-        <small>{% if post.subcategory %}{{ post.subcategory }}{% else %}{{ post.category_group }}{% endif %}</small>
-      {% endif %}
+      <h3>{{ post.title | escape }}</h3>
+      {% if post.description %}<p class="archive-editorial-description">{{ post.description | escape }}</p>{% endif %}
+      <div class="archive-editorial-meta">
+        <time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%Y.%m.%d" }}</time>
+        {% assign topic = post.subcategory | default: post.category_group %}
+        {% if topic %}<span class="index-card-topic">{{ topic | escape }}</span>{% endif %}
+      </div>
     </a>
-  </li>
-{% endfor %}
-</ul>
+  </article>
+  {% endfor %}
+</div>
 {% else %}
-  <p class="empty-note">这里还没有文章。网站后台配置完成后，你可以随时登录并发布内容。</p>
+<p class="empty-note">暂无文章。</p>
 {% endif %}
