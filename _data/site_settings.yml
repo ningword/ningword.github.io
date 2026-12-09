@@ -23,11 +23,8 @@ homepage:
 about:
   eyebrow: ABOUT / A LITTLE ABOUT ME
   title: Hi, I'm Niiing ;)
-  intro: >-
-    Curious about people, stories, and the why behind behaviors.
-
-    Interested in qualitative research, with experience in academic research and insight exploration.
-  intro_zh: ""
+  intro: Curious about people, stories, and the why behind behaviors.
+  intro_zh: :)
   paragraphs:
     - |-
       我的日常在交流、阅读、影视与音乐之间展开。
@@ -46,5 +43,5 @@ about:
       cover: /assets/uploads/s35678954.webp
     - type: film
       title: 可能的爱
-      cover: https://www.imdb.com/title/tt37803364/
+      cover: /assets/uploads/截屏2026-12-09-12.50.53.png
       creator: 李沧东
