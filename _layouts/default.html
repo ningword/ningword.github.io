@@ -9,22 +9,128 @@
   <link rel="alternate" type="application/atom+xml" title="{{ site.title }}" href="{{ '/feed.xml' | relative_url }}">
   {% seo title=false %}
 <style>
-@media(max-width:600px){
-  .site-header{flex-wrap:wrap;gap:18px;padding-top:20px;padding-bottom:18px}
-  .site-header nav{width:100%;gap:24px;flex-wrap:wrap}
-  .site-header nav a{white-space:nowrap}
+.site-header .site-menu-toggle {
+  display: inline-flex;
+  align-items: center;
+  gap: .65rem;
+  min-height: 44px;
+  padding: .45rem .95rem;
+  border: 1px solid currentColor;
+  border-radius: 2rem;
+  background: transparent;
+  color: var(--ink);
+  font: inherit;
+  font-size: .875rem;
+  cursor: pointer;
+}
+.site-menu-toggle__icon {
+  width: 16px;
+  height: 8px;
+  border-block: 1px solid currentColor;
+}
+html:has(.site-menu[open]) { overflow: hidden; }
+.site-menu {
+  position: fixed;
+  inset: 0 0 0 auto;
+  margin: 0;
+  box-sizing: border-box;
+  width: min(460px, 100%);
+  height: 100%;
+  max-width: none;
+  max-height: none;
+  overflow: auto;
+  overscroll-behavior: contain;
+  padding: clamp(24px, 5vw, 48px);
+  border: 0;
+  background: #1e2c29;
+  color: #f2eee4;
+}
+.site-menu::backdrop { background: rgb(12 19 17 / 64%); }
+.site-menu[open] { animation: site-menu-in 240ms ease-out; }
+@keyframes site-menu-in {
+  from { transform: translateX(100%); }
+  to { transform: translateX(0); }
+}
+.site-menu__heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding-bottom: 1.4rem;
+  border-bottom: 1px solid #53645d;
+}
+.site-menu__heading h2 { margin: 0; font-size: 1.8rem; font-weight: 400; }
+.site-menu__close {
+  min-width: 44px;
+  min-height: 44px;
+  padding: 0;
+  border: 1px solid #78877f;
+  border-radius: 50%;
+  background: transparent;
+  color: inherit;
+  font: inherit;
+  font-size: 1.5rem;
+  cursor: pointer;
+}
+.site-menu__links {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: .65rem;
+  margin-block: 1.5rem 2rem;
+}
+.site-menu__links a {
+  display: flex;
+  align-items: center;
+  min-height: 58px;
+  padding: .55rem .85rem;
+  border: 1px solid #53645d;
+  color: inherit;
+  text-decoration: none;
+  font-size: 1.05rem;
+  line-height: 1.45;
+}
+.site-menu__pages { display: flex; gap: 1rem; flex-wrap: wrap; }
+.site-menu__pages a { color: #d6ded3; text-underline-offset: .25em; }
+.site-menu a:hover, .site-menu__close:hover { background: #354940; }
+.site-menu :focus-visible, .site-menu-toggle:focus-visible {
+  outline: 2px solid #b58149;
+  outline-offset: 3px;
+}
+@media (max-width: 700px) {
+  body .site-header { flex-direction: row; align-items: center; flex-wrap: nowrap; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .site-menu[open] { animation: none; }
 }
 </style>
 </head>
 <body class="{% if page.layout == 'post' %}post-page{% elsif page.url == '/' %}home-page{% elsif page.url == '/content/' or page.url == '/research/' or page.url == '/archive/' %}section-page dark-section dark-index{% elsif page.url == '/about/' or page.url == '/contact/' %}section-page dark-section{% else %}section-page{% endif %}" data-theme-color="{{ page.theme_color | default: '' | escape }}" data-reading-palette="{{ page.reading_palette | default: '' | escape }}">
 <header class="site-header">
   <a class="wordmark" href="{{ '/' | relative_url }}">FIELD NOTES<span>Ning's field observation</span></a>
-  <nav aria-label="主导航">
+  <button type="button" class="site-menu-toggle" aria-haspopup="dialog" aria-controls="site-menu" aria-expanded="false">
+    <span class="site-menu-toggle__icon" aria-hidden="true"></span>栏目
+  </button>
+</header>
+<dialog id="site-menu" class="site-menu" aria-labelledby="site-menu-title">
+  <div class="site-menu__heading">
+    <h2 id="site-menu-title">栏目</h2>
+    <form method="dialog">
+      <button type="submit" class="site-menu__close" aria-label="关闭栏目" autofocus>×</button>
+    </form>
+  </div>
+  <nav class="site-menu__links" aria-label="文章分类">
+    <a href="{{ '/content/' | relative_url }}#film-reading">影视阅读</a>
+    <a href="{{ '/content/' | relative_url }}#social-observation">社会观察</a>
+    <a href="{{ '/research/' | relative_url }}#sociology">社会与公共议题研究</a>
+    <a href="{{ '/research/' | relative_url }}#market">消费与市场</a>
+  </nav>
+  <nav class="site-menu__pages" aria-label="网站页面">
     <a href="{{ '/' | relative_url }}">首页</a>
+    <a href="{{ '/archive/' | relative_url }}">全部文章</a>
     <a href="{{ '/about/' | relative_url }}">我是谁</a>
     <a href="{{ '/contact/' | relative_url }}">联系</a>
   </nav>
-</header>
+</dialog>
 {% if page.layout == 'post' %}
 <div class="reading-progress" aria-hidden="true"><span class="reading-progress__bar"></span></div>
 {% endif %}
@@ -33,6 +139,24 @@
 <script>
 (function () {
   var body = document.body;
+  var menuToggle = document.querySelector('.site-menu-toggle');
+  var siteMenu = document.getElementById('site-menu');
+  menuToggle.addEventListener('click', function () {
+    siteMenu.showModal();
+    menuToggle.setAttribute('aria-expanded', 'true');
+  });
+  siteMenu.addEventListener('close', function () {
+    menuToggle.setAttribute('aria-expanded', 'false');
+    menuToggle.focus({ preventScroll: true });
+  });
+  siteMenu.addEventListener('click', function (event) {
+    if (event.target.closest('a')) {
+      siteMenu.close();
+    } else if (event.target === siteMenu) {
+      var bounds = siteMenu.getBoundingClientRect();
+      if (event.clientX < bounds.left || event.clientX > bounds.right) siteMenu.close();
+    }
+  });
   var reduceMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
   /* Repair the previously truncated Mare of Easttown cover from verified image chunks. */
