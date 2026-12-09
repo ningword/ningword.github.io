@@ -86,7 +86,7 @@ Cova解释了人们为什么愿意通过痛苦体验暂时逃离日常生活，�
 
 <h2 id="section-04" class="story-section-heading"><span>04</span> 痛苦消费是在反抗舒适社会吗？</h2>
 
-<figure class="article-inline-illustration">
+<figure class="article-inline-illustration article-inline-illustration--wide">
 <img src="{{ '/assets/uploads/paid-pain-experiences/article-images/sled-and-office.webp' | relative_url }}" alt="一名运动员在赛道上推雪橇，画面旁是办公桌与计时器" width="1080" height="540" loading="lazy">
 </figure>
 
