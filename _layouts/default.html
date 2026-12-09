@@ -34,18 +34,18 @@ html:has(.site-menu[open]) { overflow: hidden; }
   inset: 0 0 0 auto;
   margin: 0;
   box-sizing: border-box;
-  width: min(460px, 100%);
+  width: min(540px, 100%);
   height: 100%;
   max-width: none;
   max-height: none;
   overflow: auto;
   overscroll-behavior: contain;
-  padding: clamp(24px, 5vw, 48px);
+  padding: clamp(20px, 4vw, 38px);
   border: 0;
-  background: #1e2c29;
-  color: #f2eee4;
+  background: #e7eee0;
+  color: #243931;
 }
-.site-menu::backdrop { background: rgb(12 19 17 / 64%); }
+.site-menu::backdrop { background: rgb(23 35 30 / 46%); }
 .site-menu[open] { animation: site-menu-in 240ms ease-out; }
 @keyframes site-menu-in {
   from { transform: translateX(100%); }
@@ -57,16 +57,16 @@ html:has(.site-menu[open]) { overflow: hidden; }
   justify-content: space-between;
   gap: 1rem;
   padding-bottom: 1.4rem;
-  border-bottom: 1px solid #53645d;
+  border-bottom: 1px solid #a2b19f;
 }
 .site-menu__heading h2 { margin: 0; font-size: 1.8rem; font-weight: 400; }
 .site-menu__close {
   min-width: 44px;
   min-height: 44px;
   padding: 0;
-  border: 1px solid #78877f;
+  border: 1px solid #a2b19f;
   border-radius: 50%;
-  background: transparent;
+  background: #f5f7ef;
   color: inherit;
   font: inherit;
   font-size: 1.5rem;
@@ -75,23 +75,26 @@ html:has(.site-menu[open]) { overflow: hidden; }
 .site-menu__links {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: .65rem;
+  gap: clamp(10px, 3vw, 16px);
   margin-block: 1.5rem 2rem;
 }
 .site-menu__links a {
   display: flex;
   align-items: center;
-  min-height: 58px;
-  padding: .55rem .85rem;
-  border: 1px solid #53645d;
+  min-height: clamp(82px, 16vw, 108px);
+  padding: .85rem clamp(10px, 2.8vw, 18px);
+  border: 1px solid #a2b19f;
+  background: #f5f7ef;
   color: inherit;
   text-decoration: none;
-  font-size: 1.05rem;
+  font-size: clamp(1rem, 4.3vw, 1.5rem);
   line-height: 1.45;
 }
+.site-menu__links a span { text-wrap: balance; }
+.site-menu__links a:hover, .site-menu__close:hover { background: #dce8d7; }
 .site-menu__pages { display: flex; gap: 1rem; flex-wrap: wrap; }
-.site-menu__pages a { color: #d6ded3; text-underline-offset: .25em; }
-.site-menu a:hover, .site-menu__close:hover { background: #354940; }
+.site-menu__pages a { color: #384f44; text-underline-offset: .25em; }
+.site-menu__pages a:hover { color: #182b22; }
 .site-menu :focus-visible, .site-menu-toggle:focus-visible {
   outline: 2px solid #b58149;
   outline-offset: 3px;
@@ -121,7 +124,7 @@ html:has(.site-menu[open]) { overflow: hidden; }
   <nav class="site-menu__links" aria-label="文章分类">
     <a href="{{ '/content/' | relative_url }}#film-reading">影视阅读</a>
     <a href="{{ '/content/' | relative_url }}#social-observation">社会观察</a>
-    <a href="{{ '/research/' | relative_url }}#sociology">社会与公共议题研究</a>
+    <a href="{{ '/research/' | relative_url }}#sociology"><span>社会与公共议题研究</span></a>
     <a href="{{ '/research/' | relative_url }}#market">消费与市场</a>
   </nav>
   <nav class="site-menu__pages" aria-label="网站页面">
