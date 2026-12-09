@@ -1,0 +1,8 @@
+<div class="page-intro">
+  <h1>{{ page.title | escape }}</h1>
+  <p>{{ page.description | escape }}</p>
+</div>
+{% include index-topics.html %}
+<div class="taxonomy">
+  {% include research-topic-posts.html topic=page.editorial_topic %}
+</div>

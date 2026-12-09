@@ -1,7 +1,7 @@
 <nav class="index-topics" aria-label="文章主题">
   <a href="{{ '/content/' | relative_url }}#film-reading">影视阅读</a>
   <a href="{{ '/content/' | relative_url }}#social-observation">社会观察</a>
-  <a href="{{ '/research/' | relative_url }}#sociology">社会与公共议题研究</a>
-  <a href="{{ '/research/' | relative_url }}#market">消费与市场</a>
+  <a href="{{ '/research/social-and-public-issues/' | relative_url }}"{% if page.editorial_topic == 'sociology' %} aria-current="page"{% endif %}>社会与公共议题研究</a>
+  <a href="{{ '/research/consumer-and-markets/' | relative_url }}"{% if page.editorial_topic == 'market' %} aria-current="page"{% endif %}>消费与市场</a>
   <a href="{{ '/archive/' | relative_url }}"{% if page.url == '/archive/' %} aria-current="page"{% endif %}>全部文章</a>
 </nav>
