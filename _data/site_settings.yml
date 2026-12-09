@@ -22,28 +22,29 @@ homepage:
   archive_description: 按时间回看所有记录
 about:
   eyebrow: ABOUT / A LITTLE ABOUT ME
-  title: Hi, I'm Ning ;)
+  title: Hi, I'm Niiing ;)
   intro: >-
     Curious about people, stories, and the why behind behaviors.
 
     Interested in qualitative research, with experience in academic research and insight exploration.
-  intro_zh: 保持好奇:)
+  intro_zh: ""
   paragraphs:
     - |-
-      我的日常在交流、阅读、影视、音乐与研究之间展开。
+      我的日常在交流、阅读、影视与音乐之间展开。
       它们看起来属于不同的领域，却常常把我带回相似的问题：人如何理解自己，又如何在具体的社会环境中生活？
       这里便是我保存这些探索的地方，
       在某种程度上来说，这是我的一部分。
-  photo: /assets/uploads/wechatimg352.jpg
+  photo: /assets/uploads/wechatimg348.jpg
   shelf_items:
     - type: music
       title: HIT ME HARD AND SOFT
       creator: Billie Eilish
       cover: https://coverartarchive.org/release/51b16f7c-72d1-416c-9aad-731cde6ba19a/42353133381-1200.jpg
     - type: book
-      title: 日暮时分
-      creator: 黄晳暎
-      cover: /assets/uploads/ning-dusk-cover-original.jpg
+      title: 一个人的地球派对
+      creator: 徐雯
+      cover: /assets/uploads/s35678954.webp
     - type: film
-      title: "Everest: The Other Side"
-      cover: /assets/uploads/everest-the-other-side-original.jpg
+      title: 可能的爱
+      cover: https://www.imdb.com/title/tt37803364/
+      creator: 李沧东
