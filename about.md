@@ -75,7 +75,7 @@ permalink: /about/
     <div class="about-section-marker">03 / HOW I LIKE TO WORK</div>
     <div class="about-approach__body">
       <blockquote>I start with specific questions about everyday life to understand how society is changing.</blockquote>
-      <p>我喜欢从日常生活里的具体问题出发。人们为什么开始为某种体验付费？一句原本少见的话，为什么突然流行起来？顺着这些问题往下看，常常能看见社会观念、消费习惯和生活方式正在发生的变化。</p>
+      <p>从日常生活里的具体问题出发，常常能看见社会观念、文化和生活方式的变化。</p>
     </div>
   </section>
 
