@@ -74,8 +74,8 @@ permalink: /about/
   <section class="about-approach">
     <div class="about-section-marker">03 / HOW I LIKE TO WORK</div>
     <div class="about-approach__body">
-      <blockquote>Enjoy digging into questions, connecting the dots, and turning messy ideas into clear, meaningful findings.</blockquote>
-      <p>我喜欢从一个问题出发，慢慢搜集线索、理解语境，再把复杂的材料整理成清晰而有意义的发现。比起匆忙得出结论，我更享受探索和连接的过程。</p>
+      <blockquote>I start with specific questions about everyday life to understand how society is changing.</blockquote>
+      <p>我喜欢从日常生活里的具体问题出发。人们为什么开始为某种体验付费？一句原本少见的话，为什么突然流行起来？顺着这些问题往下看，常常能看见社会观念、消费习惯和生活方式正在发生的变化。</p>
     </div>
   </section>
 
