@@ -2547,3 +2547,46 @@ body.post-page .article--compact-images .prose > figure .story-portrait {
     aspect-ratio: 4 / 3;
   }
 }
+
+
+/* Monthly notes: show all three featured articles together on wide screens. */
+@media (min-width: 1200px) {
+  .month-track {
+    gap: 18px;
+    overflow-x: hidden;
+    scroll-snap-type: none;
+    scroll-behavior: auto;
+  }
+  .month-card {
+    flex: 0 0 calc((100% - 36px) / 3);
+    max-width: calc((100% - 36px) / 3);
+    scroll-snap-stop: normal;
+  }
+  .month-card-content {
+    padding: 18px 19px 18px;
+  }
+  .month-card h4 {
+    font-size: clamp(17px, 1.35vw, 22px);
+    line-height: 1.45;
+  }
+  .month-card-content > p {
+    font-size: 11px;
+    line-height: 1.75;
+  }
+  .month-card-index {
+    left: 12px;
+    bottom: 10px;
+  }
+  .month-block > .month-heading .carousel-controls {
+    display: none;
+  }
+}
+
+@media (min-width: 701px) and (max-width: 1199px) {
+  .month-track {
+    gap: 18px;
+  }
+  .month-card {
+    flex-basis: calc((100% - 18px) / 2);
+  }
+}
