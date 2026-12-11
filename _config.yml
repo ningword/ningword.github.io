@@ -1,6 +1,6 @@
 title: "Ning's Field Notes"
 description: "关于内容、研究与实践的持续记录。"
-url: "https://lindaaaaaaaaaaaaiiii.github.io"
+url: "https://ningword.github.io"
 baseurl: ""
 lang: zh-CN
 timezone: Asia/Shanghai
@@ -22,3 +22,4 @@ defaults:
     values:
       layout: post
       author: "本站作者"
+
