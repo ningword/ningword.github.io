@@ -149,7 +149,7 @@ body.post-page[data-reading-palette="model-minority"] {
   color: var(--ink);
   background: #292f50 !important;
 }
-[data-reading-palette="model-minority"] :is(.site-main, .site-header, .site-footer) {
+body.post-page[data-reading-palette="model-minority"] :is(.site-main, .site-header, .site-footer) {
   background: #292f50 !important;
   border-color: var(--line);
 }
@@ -162,7 +162,8 @@ body.post-page[data-reading-palette="model-minority"] {
 body.post-page[data-reading-palette="model-minority"] .article--reading {
   --reading-paper: #292f50;
   --reading-column: min(680px, calc(100% - 48px));
-  --reading-cover: min(880px, calc(100% - 48px));
+  --reading-image: calc(100% - clamp(28px, 6vw, 112px));
+  --reading-cover: var(--reading-image);
 }
 body.post-page[data-reading-palette="model-minority"] .article .prose {
   color: var(--ink) !important;
@@ -177,6 +178,7 @@ body.post-page[data-reading-palette="model-minority"] .article .prose > h2 {
 }
 body.post-page[data-reading-palette="model-minority"] .article-hero {
   place-items: center;
+  aspect-ratio: 1268 / 544;
   padding: clamp(14px, 4vw, 40px);
 }
 body.post-page[data-reading-palette="model-minority"] .article-hero .article-header.article-hero__content {
@@ -192,11 +194,13 @@ body.post-page[data-reading-palette="model-minority"] .article-hero__shade {
   background: linear-gradient(180deg, #171b36a8, #171b363d 65%, #292f5099);
 }
 body.post-page[data-reading-palette="model-minority"] .article .prose > figure.article-inline-illustration--wide {
-  width: var(--reading-column);
+  width: var(--reading-image);
   margin: clamp(28px, 5vw, 52px) auto !important;
 }
-body.post-page[data-reading-palette="model-minority"] .article .prose > figure.article-inline-illustration--portrait {
-  max-width: 440px;
+@media (max-width: 600px) {
+  body.post-page[data-reading-palette="model-minority"] .article-hero {
+    aspect-ratio: 16 / 10;
+  }
 }
 body.post-page[data-reading-palette="model-minority"] .article .prose figcaption {
   margin-inline: 0 !important;
