@@ -208,9 +208,6 @@ body.post-page[data-reading-palette="model-minority"] .article .prose > figure.a
   object-fit: contain;
   margin-inline: auto;
 }
-body.post-page[data-reading-palette="model-minority"] .article .prose > figure.article-inline-illustration--portrait img {
-  width: auto;
-}
 @media (max-width: 600px) {
   body.post-page[data-reading-palette="model-minority"] .article-hero {
     aspect-ratio: 16 / 10;
