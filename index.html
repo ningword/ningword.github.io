@@ -21,13 +21,13 @@ title: 首页
         </div>
         <a class="hero-feature" href="{{ post.url | relative_url }}" aria-label="阅读全文：{{ post.title | escape }}">
           <p class="hero-kicker">{{ home_settings.latest_label | default: "LATEST FEATURED / 最新更新" }}</p>
-          <p class="hero-date">{{ post.date | date: "%Y-%m-%d" }}</p>
-          <h1>{{ post.title }}</h1>
-          {% if post.description %}<p class="hero-description">{{ post.description }}</p>{% endif %}
           <div class="hero-meta">
+            <time class="hero-date" datetime="{{ post.date | date: '%Y-%m-%d' }}">{{ post.date | date: "%Y-%m-%d" }}</time>
             {% if post.category_group %}<span>{{ post.category_group }}</span>{% endif %}
             {% if post.subcategory %}<span>{{ post.subcategory }}</span>{% endif %}
           </div>
+          <h1>{{ post.title }}</h1>
+          {% if post.description %}<p class="hero-description">{{ post.description }}</p>{% endif %}
           <span class="hero-read-link"><span class="button-copy"><span class="button-zh">阅读全文</span><span class="button-en">READ ARTICLE</span></span><span class="button-arrow">↗</span></span>
         </a>
       </article>
@@ -146,13 +146,24 @@ body.home-page .home-hero-carousel .hero-feature {
 body.home-page .home-hero-carousel .hero-feature:hover {
   background: rgba(15, 19, 34, .88);
 }
-body.home-page .home-hero-carousel .hero-feature :is(.hero-kicker, .hero-description, .hero-meta) {
+body.home-page .home-hero-carousel .hero-feature :is(.hero-kicker, .hero-description) {
   display: none;
 }
-body.home-page .home-hero-carousel .hero-feature .hero-date {
+body.home-page .home-hero-carousel .hero-feature .hero-meta {
   grid-column: 1;
-  margin: 0 0 4px;
+  align-items: center;
+  gap: 4px 8px;
+  margin: 0 0 5px;
+}
+body.home-page .home-hero-carousel .hero-feature .hero-date {
+  margin: 0;
   color: #e1e4ef;
+}
+body.home-page .home-hero-carousel .hero-feature .hero-meta span {
+  padding: 2px 6px;
+  color: #f4f1ff;
+  background: rgba(255, 255, 255, .13);
+  border-color: rgba(255, 255, 255, .22);
 }
 body.home-page .home-hero-carousel .hero-feature h1 {
   grid-column: 1;
