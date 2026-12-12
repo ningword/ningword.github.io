@@ -230,4 +230,4 @@ body.post-page[data-reading-palette="model-minority"] .article .prose figcaption
 }
 </style>
 
-<script src="{{ '/assets/js/scroll-story.js' | relative_url }}" defer></script>
+<script src="{{ '/assets/js/scroll-story.js' | relative_url }}?v=photo-transition" defer></script>

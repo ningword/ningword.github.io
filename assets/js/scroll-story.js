@@ -5,7 +5,7 @@
   if (reducedMotion.matches) return;
 
   const elements = document.querySelectorAll(
-    '[data-story-reveal], body[data-reading-palette="model-minority"] .prose > :is(p, h2, figure)'
+    '[data-story-reveal], body[data-reading-palette="model-minority"] .prose > p:is(:first-child, figure + p, figure + h2 + p)'
   );
   const animations = new Set();
   const observer = new IntersectionObserver((entries) => {
