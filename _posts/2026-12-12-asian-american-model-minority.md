@@ -1,6 +1,7 @@
 ---
 article_style: reading
 article_image_style: compact
+reading_palette: model-minority
 author: Ning
 permalink: /research/asian-american-model-minority/
 title: 被“模范”折叠的亚裔身份
@@ -19,7 +20,7 @@ tags:
 
 1966年，纽约时报发表了一篇名为《成功故事：日裔美国人风格》的文章，是“模范少数族裔”（model minority）叙事的早期代表。这一叙事在1960年代中后期的民权运动与种族政治背景下广泛传播，也加深了对亚裔的刻板印象——收入高、勤奋、顺从、从不发表政见、擅长数学科学、父母严厉等。<sup><a href="#ref-1" id="cite-1">[1]</a></sup>按皮尤研究中心对2016年美国收入数据的分析，亚裔的中位收入在所比较的族裔中最高，按第90与第10百分位收入之比衡量，族裔内部收入差距也最大。<sup><a href="#ref-2" id="cite-2">[2]</a></sup>这种对少数群体“成功”的过度泛化，从根本上掩盖了亚裔社群内部复杂的阶层分化和社会背景的多元性，使他们面临的歧视与脆弱性在公共视野中被削弱和隐形。<sup><a href="#ref-3" id="cite-3">[3]</a></sup>
 
-<figure class="article-inline-illustration article-inline-illustration--wide article-inline-illustration--documentary" style="width: min(100%, 540px)">
+<figure class="article-inline-illustration article-inline-illustration--wide article-inline-illustration--documentary article-inline-illustration--portrait">
   <img src="{{ '/assets/uploads/asian-american-model-minority/subway-illustration.webp' | relative_url }}" alt="手绘插画中，梁杰财坐在地铁的橙色长椅上。" width="1206" height="1400" loading="lazy" decoding="async">
   <figcaption>图片来源：<a href="https://www.instagram.com/cao_mjx/">@cao_mjx（Instagram 插画）</a></figcaption>
 </figure>
@@ -30,7 +31,7 @@ tags:
 
 <figure class="article-inline-illustration article-inline-illustration--wide article-inline-illustration--documentary">
   <img src="{{ '/assets/uploads/asian-american-model-minority/memorial-portraits.webp' | relative_url }}" alt="参与者在户外举起多位遇害者的纪念肖像。" width="1440" height="960" loading="lazy" decoding="async">
-  <figcaption>图片来源：原摄影者及首发页面待核实。</figcaption>
+  <figcaption>摄影：<a href="https://www.instagram.com/bbt_iphotos/">@bbt_iphotos（Instagram）</a></figcaption>
 </figure>
 
 从皇后区法拉盛独自守店的女工，到曼哈顿华埠公寓里的长者，再到感恩节前夜在地铁遇袭身亡的粤菜厨师，他们是主流媒体标签的“模范亚洲精英”吗？他们只是在城市日常中频繁出现的普通市民形象——在法拉盛街角店面里照常开门营业的店员、在华埠旧楼里过着寻常日子的六旬街坊、以及在布鲁克林粤菜馆后厨站满11个小时、踩着夜色地铁回家的厨师。正如江门恩平无数赴美打拼的普通人一样，他们用最朴素的劳动维系着跨洋家庭的生计，也构成了纽约这座城市每天最真实的肌理。<sup><a href="#ref-7" id="cite-7">[7]</a></sup>
@@ -49,9 +50,9 @@ tags:
 
 非裔民权运动经过半个多世纪的沉淀，早已建立起庞大的社会动员网络与主流话语共识。<sup><a href="#ref-12" id="cite-12">[12]</a></sup>以2020年乔治弗洛伊德（George Floyd）事件为例，据《纽约时报》根据四项民调估算，全美约有1500万至2600万人参加了抗议活动，这可能是美国历史上规模最大的群众运动；<sup><a href="#ref-13" id="cite-13">[13]</a></sup>皮尤研究中心2023年的统计显示，#BlackLivesMatter (黑人的命也是命)标签在十年间累计超过了4400万条推文，另据皮尤民调，2020年6月有67%的美国成年人支持“黑人的命也是命”运动。<sup><a href="#ref-14" id="cite-14">[14]</a></sup>这种级别的社会声量，使非裔群体的结构性困境能够迅速转化为全国性的政策与舆论议程。可以换位思考，如果是一个黑人被三个白人青少年殴打致死，我们会在何时得知这个消息？游行规模会多大？政治舆论社会语境又会如何？
 
-<figure class="article-inline-illustration article-inline-illustration--wide article-inline-illustration--documentary" style="width: min(100%, 540px)">
+<figure class="article-inline-illustration article-inline-illustration--wide article-inline-illustration--documentary article-inline-illustration--portrait">
   <img src="{{ '/assets/uploads/asian-american-model-minority/chinese-lives-matter-sign.webp' | relative_url }}" alt="一名参与者举着手写 Chinese Lives Matter 的黄色标语牌。" width="1080" height="1440" loading="lazy" decoding="async">
-  <figcaption>图片来源：原摄影者及首发页面待核实。</figcaption>
+  <figcaption>摄影：<a href="https://www.instagram.com/bbt_iphotos/">@bbt_iphotos（Instagram）</a></figcaption>
 </figure>
 
 相比之下，亚裔群体的公共运动则显得规模弱小且声量分散。皮尤2022年发布的全国代表性调查涵盖7,006名美国亚裔成年人，结果显示，尽管57%的亚裔受访者认为针对在美亚裔的歧视是一个严重问题，但高达63%的人认为美国社会对亚裔的种族与族裔议题“关注太少”。<sup><a href="#ref-15" id="cite-15">[15]</a></sup>更具讽刺意味的是，“模范少数族裔”这一叙事正是在1960年代民权运动期间流行起来的——当时主流媒体将日裔和华裔塑造成“无需政府协助即可成功”的样本，并将之置于与非裔和拉丁裔的对比之中。<sup><a href="#ref-16" id="cite-16">[16]</a></sup>这种叙事定位不仅在客观上削弱了亚裔作为“受歧视少数群体”的话语正当性。
@@ -84,6 +85,8 @@ tags:
 人们强烈的愤怒并不单单来自对身份政治和刻板标签的抗议，更多的则是在梁的故事里看到了担心加班子女安危的长辈，痛失亲密爱人的妻子，期盼父亲归来的孩子，也看到了曾经熬过漫长班次和侥幸躲过无差别袭击的自己。无论是街角店面里的女工黄少玲、华埠公寓里的长者余金，还是在12月初盼着回广东恩平看望母亲与幼子的厨师梁杰财，这些在日常中频繁出现的普通市民，他们走上大桥所要求的公道，不过是希望这座城市在评判生命的分量时，能够穿透“亚裔模范身份”的滤镜与政治计算，给予每一个按部就班生活的人同样可靠的庇护。
 
 ## 参考文献
+
+<div class="article-references" markdown="1">
 
 <span id="ref-1"></span>[1] Petersen, W.（1966年1月9日）。Success story, Japanese American style。The New York Times Magazine。 <https://encyclopedia.densho.org/Success%20Story%2C%20Japanese%20American%20Style%20%28article%29/> ; Wu, E. D.（2014）。The color of success: Asian Americans and the origins of the model minority。Princeton University Press。 <https://academic.oup.com/princeton-scholarship-online/book/14737> [↩](#cite-1 "返回正文")
 
@@ -135,10 +138,79 @@ Pérez, E., Rogbeer, K., Tran, S., Huynh, T., Ortiz, E., Crossley, H., Halili, A
 
 <span id="ref-25"></span>[25] Brooklyn District Attorney’s Office。（2026年12月4日）。Statement by Brooklyn DA Eric Gonzalez following today’s death of Jacky (Jie Cai) Liang［新闻稿］。 <https://www.brooklynda.org/2026/12/04/statement-by-brooklyn-da-eric-gonzalez-following-todays-death-of-jacky-jie-cai-liang/> [↩](#cite-25 "返回正文")
 
+</div>
+
 <style>
-body.post-page .article--compact-images{--reading-cover:min(960px,calc(100% - 36px))}
-body.post-page .article--compact-images .prose>figure.article-inline-illustration--wide{max-width:1040px}
-body.post-page .article--compact-images .article-hero__media{background:#111}
-body.post-page .article--compact-images .article-hero__image{object-fit:contain}
-body.post-page .article--compact-images .article-cover-caption{width:var(--reading-cover)}
+body.post-page[data-reading-palette="model-minority"] {
+  --ink: #f6f4fc;
+  --muted: #d0cee2;
+  --line: #525879;
+  --accent: #ff9bbb;
+  color: var(--ink);
+  background: #292f50 !important;
+}
+[data-reading-palette="model-minority"] :is(.site-main, .site-header, .site-footer) {
+  background: #292f50 !important;
+  border-color: var(--line);
+}
+[data-reading-palette="model-minority"] :is(.site-header nav a, .wordmark, .wordmark span, .site-footer, .back-link, .back-link .button-en, .tag-row, .article-end) {
+  color: var(--muted);
+}
+[data-reading-palette="model-minority"] .reading-progress__bar {
+  background: var(--accent);
+}
+body.post-page[data-reading-palette="model-minority"] .article--reading {
+  --reading-paper: #292f50;
+  --reading-column: min(680px, calc(100% - 48px));
+  --reading-cover: min(880px, calc(100% - 48px));
+}
+body.post-page[data-reading-palette="model-minority"] .article .prose {
+  color: var(--ink) !important;
+}
+body.post-page[data-reading-palette="model-minority"] .article :is(.prose > p, .prose > h2, .article-references, .tag-row, .article-end) {
+  width: var(--reading-column);
+  margin-inline: auto;
+}
+body.post-page[data-reading-palette="model-minority"] .article .prose a,
+body.post-page[data-reading-palette="model-minority"] .article .prose > h2 {
+  color: var(--accent);
+}
+body.post-page[data-reading-palette="model-minority"] .article-hero {
+  place-items: center;
+  padding: clamp(14px, 4vw, 40px);
+}
+body.post-page[data-reading-palette="model-minority"] .article-hero .article-header.article-hero__content {
+  text-align: center;
+}
+body.post-page[data-reading-palette="model-minority"] .article-hero__media {
+  background: var(--reading-paper);
+}
+body.post-page[data-reading-palette="model-minority"] .article-hero__image {
+  object-fit: contain;
+}
+body.post-page[data-reading-palette="model-minority"] .article-hero__shade {
+  background: linear-gradient(180deg, #171b36a8, #171b363d 65%, #292f5099);
+}
+body.post-page[data-reading-palette="model-minority"] .article .prose > figure.article-inline-illustration--wide {
+  width: var(--reading-column);
+  margin: clamp(28px, 5vw, 52px) auto !important;
+}
+body.post-page[data-reading-palette="model-minority"] .article .prose > figure.article-inline-illustration--portrait {
+  max-width: 440px;
+}
+body.post-page[data-reading-palette="model-minority"] .article .prose figcaption {
+  margin-inline: 0 !important;
+  border-color: var(--accent);
+  color: var(--muted);
+}
+[data-reading-palette="model-minority"] .article-references {
+  color: var(--muted);
+  font-size: clamp(16px, calc(1.85vw - 4px), 20px);
+  line-height: 1.75;
+  letter-spacing: normal;
+  overflow-wrap: anywhere;
+}
+[data-reading-palette="model-minority"] :is([id^="ref-"], [id^="cite-"]) {
+  scroll-margin-top: 90px;
+}
 </style>
