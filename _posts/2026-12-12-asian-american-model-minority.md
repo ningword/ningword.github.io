@@ -143,14 +143,14 @@ Pérez, E., Rogbeer, K., Tran, S., Huynh, T., Ortiz, E., Crossley, H., Halili, A
 <style>
 body.post-page[data-reading-palette="model-minority"] {
   --ink: #f6f4fc;
-  --muted: #ddd2e9;
-  --line: #68577c;
+  --muted: #e5e9ff;
+  --line: #576abb;
   --accent: #ff9bbb;
   color: var(--ink);
-  background: #38294f !important;
+  background: #20369b !important;
 }
 body.post-page[data-reading-palette="model-minority"] :is(.site-main, .site-header, .site-footer) {
-  background: #38294f !important;
+  background: #20369b !important;
   border-color: var(--line);
 }
 [data-reading-palette="model-minority"] :is(.site-header nav a, .wordmark, .wordmark span, .site-footer, .back-link, .back-link .button-en, .tag-row, .article-end) {
@@ -160,7 +160,7 @@ body.post-page[data-reading-palette="model-minority"] :is(.site-main, .site-head
   background: var(--accent);
 }
 body.post-page[data-reading-palette="model-minority"] .article--reading {
-  --reading-paper: #38294f;
+  --reading-paper: #20369b;
   --reading-column: min(680px, calc(100% - 48px));
   --reading-image: calc(100% - clamp(28px, 6vw, 112px));
   --reading-cover: var(--reading-image);
@@ -193,20 +193,23 @@ body.post-page[data-reading-palette="model-minority"] .article-hero__image {
   object-fit: contain;
 }
 body.post-page[data-reading-palette="model-minority"] .article-hero__shade {
-  background: linear-gradient(180deg, #211630a8, #2116303d 65%, #38294f99);
+  background: linear-gradient(180deg, #142369a8, #1423693d 65%, #20369b99);
 }
 body.post-page[data-reading-palette="model-minority"] .article .prose > figure.article-inline-illustration--wide {
-  width: var(--reading-image);
+  width: calc(100% - clamp(16px, 2vw, 40px));
   margin: clamp(28px, 5vw, 52px) auto !important;
 }
 body.post-page[data-reading-palette="model-minority"] .article .prose > figure.article-inline-illustration--wide img {
-  width: auto;
+  width: 100%;
   height: auto;
   max-width: 100%;
-  max-height: 76vh;
-  max-height: 76svh;
+  max-height: min(90vh, calc(100vh - 104px));
+  max-height: min(90svh, calc(100svh - 104px));
   object-fit: contain;
   margin-inline: auto;
+}
+body.post-page[data-reading-palette="model-minority"] .article .prose > figure.article-inline-illustration--portrait img {
+  width: auto;
 }
 @media (max-width: 600px) {
   body.post-page[data-reading-palette="model-minority"] .article-hero {
