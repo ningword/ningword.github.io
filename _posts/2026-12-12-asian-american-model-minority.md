@@ -164,6 +164,9 @@ body.post-page[data-reading-palette="model-minority"] .article--reading {
   --reading-column: min(680px, calc(100% - 48px));
   --reading-image: calc(100% - clamp(28px, 6vw, 112px));
   --reading-cover: var(--reading-image);
+  --reading-frame-ratio: 1268 / 544;
+  --reading-frame-height: 76vh;
+  --reading-frame-height: 76svh;
 }
 body.post-page[data-reading-palette="model-minority"] .article .prose,
 body.post-page[data-reading-palette="model-minority"] .article .prose :is(p, strong, em) {
@@ -179,8 +182,8 @@ body.post-page[data-reading-palette="model-minority"] .article .prose > h2 {
 }
 body.post-page[data-reading-palette="model-minority"] .article-hero {
   place-items: center;
-  aspect-ratio: 1268 / 544;
-  max-height: 76svh;
+  aspect-ratio: var(--reading-frame-ratio);
+  max-height: var(--reading-frame-height);
   padding: clamp(14px, 4vw, 40px);
 }
 body.post-page[data-reading-palette="model-minority"] .article-hero .article-header.article-hero__content {
@@ -196,21 +199,22 @@ body.post-page[data-reading-palette="model-minority"] .article-hero__shade {
   background: linear-gradient(180deg, #142369a8, #1423693d 65%, #20369b99);
 }
 body.post-page[data-reading-palette="model-minority"] .article .prose > figure.article-inline-illustration--wide {
-  width: calc(100% - clamp(16px, 2vw, 40px));
+  width: var(--reading-image);
   margin: clamp(28px, 5vw, 52px) auto !important;
 }
 body.post-page[data-reading-palette="model-minority"] .article .prose > figure.article-inline-illustration--wide img {
   width: 100%;
   height: auto;
   max-width: 100%;
-  max-height: min(90vh, calc(100vh - 104px));
-  max-height: min(90svh, calc(100svh - 104px));
+  aspect-ratio: var(--reading-frame-ratio);
+  max-height: var(--reading-frame-height);
+  background: #1b308a;
   object-fit: contain;
   margin-inline: auto;
 }
 @media (max-width: 600px) {
-  body.post-page[data-reading-palette="model-minority"] .article-hero {
-    aspect-ratio: 16 / 10;
+  body.post-page[data-reading-palette="model-minority"] .article--reading {
+    --reading-frame-ratio: 16 / 10;
   }
 }
 body.post-page[data-reading-palette="model-minority"] .article .prose figcaption {
