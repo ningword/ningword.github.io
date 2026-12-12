@@ -165,8 +165,9 @@ body.post-page[data-reading-palette="model-minority"] .article--reading {
   --reading-image: calc(100% - clamp(28px, 6vw, 112px));
   --reading-cover: var(--reading-image);
 }
-body.post-page[data-reading-palette="model-minority"] .article .prose {
-  color: var(--ink) !important;
+body.post-page[data-reading-palette="model-minority"] .article .prose,
+body.post-page[data-reading-palette="model-minority"] .article .prose :is(p, strong, em) {
+  color: var(--ink);
 }
 body.post-page[data-reading-palette="model-minority"] .article :is(.prose > p, .prose > h2, .article-references, .tag-row, .article-end) {
   width: var(--reading-column);
@@ -218,3 +219,5 @@ body.post-page[data-reading-palette="model-minority"] .article .prose figcaption
   scroll-margin-top: 90px;
 }
 </style>
+
+<script src="{{ '/assets/js/scroll-story.js' | relative_url }}" defer></script>

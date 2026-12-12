@@ -1,0 +1,100 @@
+---
+layout: default
+title: 末班车之后
+description: 一篇关于夜间通勤与城市生活的滚动叙事示例。
+permalink: /research/scroll-story-demo/
+---
+<article class="scroll-demo">
+  <header class="scroll-demo__hero">
+    <p>滚动叙事示例</p>
+    <h1>末班车之后</h1>
+    <p class="scroll-demo__deck">当城市结束一天的营业，还有谁在回家的路上？</p>
+  </header>
+
+  <div class="scroll-demo__copy scroll-demo__intro" data-story-reveal>
+    <p>晚上十一点，商场的玻璃门一扇扇落锁。最后一班地铁驶入站台，车厢里有人抱着刚换下的工服，有人提着便利店的饭团。对刚下班的人来说，城市的夜晚才刚开始。</p>
+  </div>
+
+  <section aria-labelledby="story-platform">
+    <h2 class="scroll-demo__copy" id="story-platform" data-story-reveal>站台上的十分钟</h2>
+    <p class="scroll-demo__copy" data-story-reveal>电子屏还剩十分钟。有人给家里发消息，有人趁信号还在，把第二天的闹钟提前。白天密集的发车间隔，在这里变成了十分钟的安静。</p>
+    <figure class="scroll-demo__figure" data-story-reveal>
+      <div class="scroll-demo__art scroll-demo__art--platform" aria-hidden="true"></div>
+      <figcaption>示意图 · 空站台与夜间照明</figcaption>
+    </figure>
+    <p class="scroll-demo__copy" data-story-reveal>错过这一班，回家的路线就要重新计算。多走两公里，还是把今天最后一笔支出留给出租车？</p>
+  </section>
+
+  <section aria-labelledby="story-window">
+    <h2 class="scroll-demo__copy" id="story-window" data-story-reveal>亮着灯的窗口</h2>
+    <p class="scroll-demo__copy" data-story-reveal>车从地下开到地面，窗外开始出现零散的灯。一家便利店正在补货，路边的餐馆把桌椅叠起来，还有一间小店的窗口冒着热气。</p>
+    <figure class="scroll-demo__figure" data-story-reveal>
+      <div class="scroll-demo__art scroll-demo__art--windows" aria-hidden="true"></div>
+      <figcaption>示意图 · 深夜仍亮着灯的店面</figcaption>
+    </figure>
+    <p class="scroll-demo__copy" data-story-reveal>对经过的人而言，那扇亮着的窗意味着还能买到热水。对站在窗后的人而言，它意味着自己的末班车还没到。</p>
+  </section>
+
+  <section aria-labelledby="story-home">
+    <h2 class="scroll-demo__copy" id="story-home" data-story-reveal>出站以后</h2>
+    <p class="scroll-demo__copy" data-story-reveal>最后一段路通常没有时刻表。有人穿过广场，有人绕到有路灯的大街。白天习以为常的捷径，在夜里可能变成一段需要重新衡量的距离。</p>
+    <figure class="scroll-demo__figure" data-story-reveal>
+      <div class="scroll-demo__art scroll-demo__art--street" aria-hidden="true"></div>
+      <figcaption>示意图 · 从出站口延伸出去的路灯</figcaption>
+    </figure>
+    <p class="scroll-demo__copy" data-story-reveal>城市的通勤，究竟在列车到站时结束，还是在每个人安全打开家门时结束？</p>
+  </section>
+</article>
+
+<style>
+.scroll-demo {
+  --story-ink: #f6f3fc;
+  --story-muted: #d7d1e7;
+  --story-pink: #ffb1ca;
+  --story-column: min(680px, calc(100% - 44px));
+  background: #252b48;
+  color: var(--story-ink);
+  font-family: var(--font-reading, sans-serif);
+  padding: 0 0 clamp(70px, 10vw, 150px);
+}
+body:has(.scroll-demo) .site-main {
+  width: 100%;
+  max-width: none;
+  padding: 0;
+}
+.scroll-demo__hero {
+  display: grid;
+  align-content: center;
+  min-height: min(640px, 80svh);
+  padding: 40px 22px;
+  text-align: center;
+  background: radial-gradient(ellipse at 75% 8%, #48446c, transparent 64%), #1e2440;
+}
+.scroll-demo__hero p { margin: 0; color: var(--story-muted); }
+.scroll-demo__hero h1 { margin: .2em 0; font-size: clamp(3rem, 9vw, 7rem); line-height: 1.2; color: var(--story-ink); }
+.scroll-demo__deck { font-size: clamp(17px, 2vw, 24px); }
+.scroll-demo__copy { width: var(--story-column); margin-inline: auto; }
+.scroll-demo p.scroll-demo__copy, .scroll-demo__intro { font-size: clamp(18px, 1.8vw, 23px); line-height: 1.95; }
+.scroll-demo__intro { margin-block: clamp(55px, 9vw, 130px) clamp(64px, 9vw, 120px); }
+.scroll-demo section + section { margin-top: clamp(75px, 11vw, 155px); }
+.scroll-demo h2 { margin-bottom: 22px; color: var(--story-pink); font-size: clamp(27px, 3vw, 40px); }
+.scroll-demo__figure { width: calc(100% - clamp(28px, 6vw, 112px)); margin: clamp(30px, 5vw, 68px) auto; }
+.scroll-demo__figure figcaption { margin-top: 12px; color: var(--story-muted); font-size: 14px; }
+.scroll-demo__art { aspect-ratio: 2.3; min-height: 190px; background-color: #17203a; }
+.scroll-demo__art--platform {
+  background-image: linear-gradient(168deg, transparent 58%, #f4aa9c 58.4%, #f4aa9c 59.1%, #23213a 59.8%),
+    repeating-linear-gradient(90deg, transparent 0 14%, #7982aa 14% 15%, transparent 15% 21%),
+    linear-gradient(#16213e 12%, #586a96 55%, #151b31 55%);
+}
+.scroll-demo__art--windows {
+  background-image: repeating-linear-gradient(90deg, #161b34 0 8%, transparent 8% 21%, #161b34 21% 29%),
+    repeating-linear-gradient(0deg, #161b34 0 22%, #eeb18a 22% 37%, #b76e88 37% 42%, #161b34 42% 54%);
+}
+.scroll-demo__art--street {
+  background-image: radial-gradient(ellipse at 25% 30%, #ffca96 0 1%, transparent 14%),
+    radial-gradient(ellipse at 70% 40%, #ffbdd1 0 1%, transparent 9%),
+    conic-gradient(from 151deg at 58% 39%, #666183 0 57deg, transparent 57deg),
+    linear-gradient(#10152c, #424467);
+}
+</style>
+<script src="{{ '/assets/js/scroll-story.js' | relative_url }}" defer></script>
