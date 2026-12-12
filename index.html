@@ -131,30 +131,57 @@ title: 首页
 
 <style>
 body.home-page .home-hero-carousel .hero-feature {
-  width: min(500px, 61%);
-  padding: clamp(15px, 2vw, 25px);
-  border-radius: 20px;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: center;
+  column-gap: clamp(12px, 3vw, 40px);
+  right: 5.5%;
+  width: auto;
+  padding: 12px clamp(16px, 2.2vw, 28px);
+  border: 1px solid rgba(255, 255, 255, .23);
+  border-radius: 10px;
+  background: rgba(15, 19, 34, .77);
+  backdrop-filter: blur(5px);
+}
+body.home-page .home-hero-carousel .hero-feature:hover {
+  background: rgba(15, 19, 34, .88);
+}
+body.home-page .home-hero-carousel .hero-feature :is(.hero-kicker, .hero-description, .hero-meta) {
+  display: none;
+}
+body.home-page .home-hero-carousel .hero-feature .hero-date {
+  grid-column: 1;
+  margin: 0 0 4px;
+  color: #e1e4ef;
 }
 body.home-page .home-hero-carousel .hero-feature h1 {
-  font-size: clamp(23px, 2.45vw, 34px);
-  line-height: 1.28;
-  margin-bottom: 10px;
+  grid-column: 1;
+  margin: 0;
+  color: #fff;
+  font-size: clamp(22px, 2.2vw, 32px);
+  line-height: 1.25;
 }
-body.home-page .home-hero-carousel .hero-feature :is(.hero-kicker, .hero-date, .hero-description, .hero-meta) {
-  margin-bottom: 9px;
+body.home-page .home-hero-carousel .hero-feature .hero-read-link {
+  grid-column: 2;
+  grid-row: 1 / span 2;
+  color: #fff;
+  border: 0;
+  padding: 0;
+  white-space: nowrap;
 }
-body.home-page .home-hero-carousel .hero-description {
-  font-size: 13px;
-  line-height: 1.65;
+body.home-page .home-hero-carousel .hero-feature .button-en {
+  display: none;
 }
 @media (max-width: 650px) {
   body.home-page .home-hero-carousel .hero-feature {
-    width: auto;
-    padding: 14px 16px;
-    border-radius: 14px;
+    right: 18px;
+    padding: 10px 14px;
   }
   body.home-page .home-hero-carousel .hero-feature h1 {
-    font-size: clamp(21px, 5.2vw, 25px);
+    font-size: clamp(18px, 4.8vw, 23px);
+  }
+  body.home-page .home-hero-carousel .hero-feature .hero-read-link .button-copy {
+    display: none;
   }
 }
 </style>
