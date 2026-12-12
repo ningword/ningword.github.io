@@ -128,3 +128,33 @@ title: 首页
   </a>
 </section>
 {% endif %}
+
+<style>
+body.home-page .home-hero-carousel .hero-feature {
+  width: min(500px, 61%);
+  padding: clamp(15px, 2vw, 25px);
+  border-radius: 20px;
+}
+body.home-page .home-hero-carousel .hero-feature h1 {
+  font-size: clamp(23px, 2.45vw, 34px);
+  line-height: 1.28;
+  margin-bottom: 10px;
+}
+body.home-page .home-hero-carousel .hero-feature :is(.hero-kicker, .hero-date, .hero-description, .hero-meta) {
+  margin-bottom: 9px;
+}
+body.home-page .home-hero-carousel .hero-description {
+  font-size: 13px;
+  line-height: 1.65;
+}
+@media (max-width: 650px) {
+  body.home-page .home-hero-carousel .hero-feature {
+    width: auto;
+    padding: 14px 16px;
+    border-radius: 14px;
+  }
+  body.home-page .home-hero-carousel .hero-feature h1 {
+    font-size: clamp(21px, 5.2vw, 25px);
+  }
+}
+</style>
