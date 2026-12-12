@@ -143,14 +143,14 @@ Pérez, E., Rogbeer, K., Tran, S., Huynh, T., Ortiz, E., Crossley, H., Halili, A
 <style>
 body.post-page[data-reading-palette="model-minority"] {
   --ink: #f6f4fc;
-  --muted: #d0cee2;
-  --line: #525879;
+  --muted: #ddd2e9;
+  --line: #68577c;
   --accent: #ff9bbb;
   color: var(--ink);
-  background: #292f50 !important;
+  background: #38294f !important;
 }
 body.post-page[data-reading-palette="model-minority"] :is(.site-main, .site-header, .site-footer) {
-  background: #292f50 !important;
+  background: #38294f !important;
   border-color: var(--line);
 }
 [data-reading-palette="model-minority"] :is(.site-header nav a, .wordmark, .wordmark span, .site-footer, .back-link, .back-link .button-en, .tag-row, .article-end) {
@@ -160,7 +160,7 @@ body.post-page[data-reading-palette="model-minority"] :is(.site-main, .site-head
   background: var(--accent);
 }
 body.post-page[data-reading-palette="model-minority"] .article--reading {
-  --reading-paper: #292f50;
+  --reading-paper: #38294f;
   --reading-column: min(680px, calc(100% - 48px));
   --reading-image: calc(100% - clamp(28px, 6vw, 112px));
   --reading-cover: var(--reading-image);
@@ -180,6 +180,7 @@ body.post-page[data-reading-palette="model-minority"] .article .prose > h2 {
 body.post-page[data-reading-palette="model-minority"] .article-hero {
   place-items: center;
   aspect-ratio: 1268 / 544;
+  max-height: 76svh;
   padding: clamp(14px, 4vw, 40px);
 }
 body.post-page[data-reading-palette="model-minority"] .article-hero .article-header.article-hero__content {
@@ -192,11 +193,20 @@ body.post-page[data-reading-palette="model-minority"] .article-hero__image {
   object-fit: contain;
 }
 body.post-page[data-reading-palette="model-minority"] .article-hero__shade {
-  background: linear-gradient(180deg, #171b36a8, #171b363d 65%, #292f5099);
+  background: linear-gradient(180deg, #211630a8, #2116303d 65%, #38294f99);
 }
 body.post-page[data-reading-palette="model-minority"] .article .prose > figure.article-inline-illustration--wide {
   width: var(--reading-image);
   margin: clamp(28px, 5vw, 52px) auto !important;
+}
+body.post-page[data-reading-palette="model-minority"] .article .prose > figure.article-inline-illustration--wide img {
+  width: auto;
+  height: auto;
+  max-width: 100%;
+  max-height: 76vh;
+  max-height: 76svh;
+  object-fit: contain;
+  margin-inline: auto;
 }
 @media (max-width: 600px) {
   body.post-page[data-reading-palette="model-minority"] .article-hero {
